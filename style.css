@@ -131,6 +131,7 @@ body {
 
 .description {
   color: #999;
+  font-style: italic;
 }
 
 /* Section 2: Links */
