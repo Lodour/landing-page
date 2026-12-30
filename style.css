@@ -38,9 +38,6 @@
   --icon-instagram-light: #c13566;
   --icon-instagram-dark: #f0749f;
 
-  --icon-linkedin-light: #1666b8;
-  --icon-linkedin-dark: #6aaeff;
-
   --icon-email-light: #566170;
   --icon-email-dark: #9aa7b8;
 
@@ -58,7 +55,6 @@
   --icon-blog: var(--icon-blog-light);
   --icon-github: var(--icon-github-light);
   --icon-instagram: var(--icon-instagram-light);
-  --icon-linkedin: var(--icon-linkedin-light);
   --icon-email: var(--icon-email-light);
 
   --balloon-border-radius: 4px;
@@ -87,7 +83,6 @@
     --icon-blog: var(--icon-blog-dark);
     --icon-github: var(--icon-github-dark);
     --icon-instagram: var(--icon-instagram-dark);
-    --icon-linkedin: var(--icon-linkedin-dark);
     --icon-email: var(--icon-email-dark);
   }
 }
@@ -108,7 +103,6 @@
     --icon-blog: light-dark(var(--icon-blog-light), var(--icon-blog-dark));
     --icon-github: light-dark(var(--icon-github-light), var(--icon-github-dark));
     --icon-instagram: light-dark(var(--icon-instagram-light), var(--icon-instagram-dark));
-    --icon-linkedin: light-dark(var(--icon-linkedin-light), var(--icon-linkedin-dark));
     --icon-email: light-dark(var(--icon-email-light), var(--icon-email-dark));
   }
 }
@@ -307,7 +301,6 @@ p.description {
 .link-blog { --icon-color: var(--icon-blog); }
 .link-github { --icon-color: var(--icon-github); }
 .link-instagram { --icon-color: var(--icon-instagram); }
-.link-linkedin { --icon-color: var(--icon-linkedin); }
 .link-email { --icon-color: var(--icon-email); }
 
 @media (prefers-reduced-motion: reduce) {
