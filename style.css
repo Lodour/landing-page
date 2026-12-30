@@ -26,23 +26,23 @@
   --focus-light: #5b4cc4;
   --focus-dark: #9e93f5;
 
-  --icon-research-light: #6a5acd;
-  --icon-research-dark: #9e93f5;
+  --icon-research-light: #5b50b8;
+  --icon-research-dark: #a59bf5;
 
-  --icon-blog-light: #b44b1a;
-  --icon-blog-dark: #e27d4b;
+  --icon-blog-light: #b85627;
+  --icon-blog-dark: #e58f65;
 
   --icon-github-light: #24292f;
-  --icon-github-dark: #e6edf3;
+  --icon-github-dark: #dde4ee;
 
-  --icon-instagram-light: #d62964;
-  --icon-instagram-dark: #f26092;
+  --icon-instagram-light: #c13566;
+  --icon-instagram-dark: #f0749f;
 
-  --icon-linkedin-light: #0a66c2;
-  --icon-linkedin-dark: #5ca8ff;
+  --icon-linkedin-light: #1666b8;
+  --icon-linkedin-dark: #6aaeff;
 
-  --icon-key-light: #586069;
-  --icon-key-dark: #a6b0bf;
+  --icon-email-light: #566170;
+  --icon-email-dark: #9aa7b8;
 
   --bg: var(--bg-light);
   --text: var(--text-light);
@@ -59,7 +59,7 @@
   --icon-github: var(--icon-github-light);
   --icon-instagram: var(--icon-instagram-light);
   --icon-linkedin: var(--icon-linkedin-light);
-  --icon-key: var(--icon-key-light);
+  --icon-email: var(--icon-email-light);
 
   --balloon-border-radius: 4px;
   --balloon-font-size: 12px;
@@ -88,7 +88,7 @@
     --icon-github: var(--icon-github-dark);
     --icon-instagram: var(--icon-instagram-dark);
     --icon-linkedin: var(--icon-linkedin-dark);
-    --icon-key: var(--icon-key-dark);
+    --icon-email: var(--icon-email-dark);
   }
 }
 
@@ -109,7 +109,7 @@
     --icon-github: light-dark(var(--icon-github-light), var(--icon-github-dark));
     --icon-instagram: light-dark(var(--icon-instagram-light), var(--icon-instagram-dark));
     --icon-linkedin: light-dark(var(--icon-linkedin-light), var(--icon-linkedin-dark));
-    --icon-key: light-dark(var(--icon-key-light), var(--icon-key-dark));
+    --icon-email: light-dark(var(--icon-email-light), var(--icon-email-dark));
   }
 }
 
@@ -280,33 +280,35 @@ p.description {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
+  color: var(--icon-color);
   text-decoration: none;
-  opacity: 0.9;
+  opacity: 0.88;
   transition: opacity 0.18s ease-out, transform 0.18s ease-out;
 }
 
 .links a svg {
   display: block;
-  height: 25px;
+  height: 23px;
   width: auto;
-  max-width: 31px;
+  max-width: 28px;
 }
 
 .links a:hover,
-.links a:focus-visible {
+.links a:focus-visible,
+.links a:active {
   opacity: 1;
-  transform: translateY(-1px);
+  transform: translateY(-1.5px);
 }
 
 /* Icon brand colors */
-.links li:nth-child(1) a { color: var(--icon-research); }
-.links li:nth-child(2) a { color: var(--icon-blog); }
-.links li:nth-child(3) a { color: var(--icon-github); }
-.links li:nth-child(4) a { color: var(--icon-instagram); }
-.links li:nth-child(5) a { color: var(--icon-linkedin); }
-.links li:nth-child(6) a { color: var(--icon-key); }
+.link-research { --icon-color: var(--icon-research); }
+.link-blog { --icon-color: var(--icon-blog); }
+.link-github { --icon-color: var(--icon-github); }
+.link-instagram { --icon-color: var(--icon-instagram); }
+.link-linkedin { --icon-color: var(--icon-linkedin); }
+.link-email { --icon-color: var(--icon-email); }
 
 @media (prefers-reduced-motion: reduce) {
   [aria-label][data-balloon-pos]::before,
@@ -316,7 +318,8 @@ p.description {
   }
 
   .links a:hover,
-  .links a:focus-visible {
+  .links a:focus-visible,
+  .links a:active {
     transform: none;
   }
 }
